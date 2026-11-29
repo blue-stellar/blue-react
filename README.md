@@ -1,5 +1,7 @@
 # @blue-stellar/react
 
+> **Live Demo**: [https://blue.izuaba.xyz/](https://blue.izuaba.xyz/)
+
 React Context, TanStack Query hooks, and ledger-reactive state for Stellar & Soroban.
 
 ## Features
