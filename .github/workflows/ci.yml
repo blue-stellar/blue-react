@@ -10,28 +10,37 @@ jobs:
   build-and-test:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: Checkout blue-core
         uses: actions/checkout@v4
+        with:
+          repository: blue-stellar/blue-core
+          path: blue-core
+
+      - name: Checkout blue-react
+        uses: actions/checkout@v4
+        with:
+          path: blue-react
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
         with:
-          version: 11
+          package_json_file: blue-react/package.json
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: 'pnpm'
 
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile=false
+      - name: Build blue-core
+        run: |
+          cd blue-core
+          pnpm install --frozen-lockfile=false
+          pnpm build
 
-      - name: Typecheck
-        run: pnpm typecheck
-
-      - name: Run Tests
-        run: pnpm test
-
-      - name: Build
-        run: pnpm build
+      - name: Test and build blue-react
+        run: |
+          cd blue-react
+          pnpm install --frozen-lockfile=false
+          pnpm typecheck
+          pnpm test
+          pnpm build
