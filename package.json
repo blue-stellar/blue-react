@@ -39,6 +39,9 @@
   ],
   "author": "Blue Stellar Team",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/blue-stellar/blue-react.git"
