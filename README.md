@@ -1,5 +1,8 @@
 # @blue-stellar/react
 
+[![npm version](https://img.shields.io/npm/v/@blue-stellar/react.svg?style=flat-square&color=0052FF)](https://www.npmjs.com/package/@blue-stellar/react)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
+
 > **Live Demo**: [https://blue.izuaba.xyz/](https://blue.izuaba.xyz/)
 
 React Context, TanStack Query hooks, and ledger-reactive state for Stellar & Soroban.
