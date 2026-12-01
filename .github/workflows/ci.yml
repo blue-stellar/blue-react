@@ -22,7 +22,7 @@ jobs:
           path: blue-react
 
       - name: Install pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v6
         with:
           package_json_file: blue-react/package.json
 
