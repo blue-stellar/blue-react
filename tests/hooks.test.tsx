@@ -87,7 +87,7 @@ describe('Blue React Hooks', () => {
     expect(result.current.account.isConnected).toBe(false);
   });
 
-  it('useBalance fetches balance and falls back gracefully', async () => {
+  it('useBalance reads balances over RPC when Horizon is not configured', async () => {
     const kp = Keypair.random();
     const connector = new MockConnector({ id: 'mock', keypair: kp });
     const client = new BlueClient({
@@ -95,11 +95,16 @@ describe('Blue React Hooks', () => {
       connectors: [connector],
     });
 
+    client.getRpc().getLedgerEntries = vi.fn().mockResolvedValue({
+      entries: [{ val: { type: 'account', account: { balance: 100_0000000n } } }],
+    });
+
     const wrapper = createTestWrapper(client);
     const { result } = renderHook(() => useBalance({ address: kp.publicKey() }), { wrapper });
 
     await waitFor(() => expect(result.current.isSuccess).toBe(true));
     expect(result.current.data?.symbol).toBe('XLM');
+    expect(result.current.data?.value).toBe('100.0000000');
   });
 
   it('useSendTransaction executes send pipeline and invalidates balance', async () => {
