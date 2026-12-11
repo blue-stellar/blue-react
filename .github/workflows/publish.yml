@@ -59,7 +59,7 @@ jobs:
       - name: Prepare package.json for publishing
         run: |
           cd blue-react
-          sed -i 's|"file:../blue-core"|"^0.1.0"|g' package.json
+          sed -i 's|"file:../blue-core"|"^0.2.0"|g' package.json
 
       - name: Publish to npm
         run: |
