@@ -1,10 +1,10 @@
 import { describe, it, expect, vi } from 'vitest';
 import { renderHook, act, waitFor } from '@testing-library/react';
 import type { ReactNode } from 'react';
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { QueryClient, QueryClientProvider, useQueryClient } from '@tanstack/react-query';
 import { Keypair, TransactionBuilder, Networks, Account, Operation, Asset } from '@stellar/stellar-sdk';
 import { BlueClient, MockConnector } from '@blue-stellar/core';
-import { BlueProvider } from '../src/context.js';
+import { BlueProvider, useBlue } from '../src/context.js';
 import { useAccount } from '../src/hooks/useAccount.js';
 import { useConnect, useDisconnect } from '../src/hooks/useConnect.js';
 import { useBalance } from '../src/hooks/useBalance.js';
@@ -166,5 +166,25 @@ describe('Blue React Hooks', () => {
     expect(txRes.status).toBe('SUCCESS');
     expect(txRes.hash).toBe('mock-tx-hash-789');
     expect(txRes.ledger).toBe(105);
+  });
+
+  it('keeps the fallback QueryClient and inline-config client across re-renders', () => {
+    function Wrapper({ children }: { children: ReactNode }) {
+      // Inline config literal: a new object on every render.
+      return (
+        <BlueProvider config={{ rpcUrl: 'https://rpc.example', networkPassphrase: Networks.PUBLIC }} autoConnect={false}>
+          {children}
+        </BlueProvider>
+      );
+    }
+    const { result, rerender } = renderHook(() => ({ qc: useQueryClient(), blue: useBlue() }), {
+      wrapper: Wrapper,
+    });
+    const first = result.current;
+    rerender();
+    expect(result.current.qc).toBe(first.qc);
+    expect(result.current.blue.client).toBe(first.blue.client);
+    expect(result.current.blue.network).toBe('PUBLIC');
+    expect(result.current.blue.rpcUrl).toBe('https://rpc.example');
   });
 });
