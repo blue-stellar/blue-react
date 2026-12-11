@@ -14,7 +14,7 @@ importers:
     devDependencies:
       '@stellar/stellar-sdk':
         specifier: ^17.4.0
-        version: 17.4.0(debug@4.4.3)
+        version: 17.5.0(debug@4.4.3)
       '@tanstack/react-query':
         specifier: ^5.62.7
         version: 5.108.4(@types/react@19.3.3)(react@19.3.1)
@@ -32,7 +32,7 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       jsdom:
         specifier: ^31.0.1
-        version: 31.0.1(@noble/hashes@2.4.0)
+        version: 31.0.1(@noble/hashes@2.5.0)
       react:
         specifier: ^19.0.0
         version: 19.3.1
@@ -47,7 +47,7 @@ importers:
         version: 5.9.3
       vitest:
         specifier: ^2.1.8
-        version: 2.1.9(@types/node@22.20.7)(jsdom@31.0.1(@noble/hashes@2.4.0))
+        version: 2.1.9(@types/node@22.20.7)(jsdom@31.0.1(@noble/hashes@2.5.0))
 
 packages:
 
@@ -555,8 +555,8 @@ packages:
     resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
     engines: {node: ^14.21.3 || >=16}
 
-  '@noble/hashes@2.4.0':
-    resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
+  '@noble/hashes@2.5.0':
+    resolution: {integrity: sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==}
     engines: {node: '>= 20.19.0'}
 
   '@phosphor-icons/webcomponents@2.1.5':
@@ -1223,8 +1223,8 @@ packages:
     resolution: {integrity: sha512-HBDNKnxr+ecdaEmbZ0mcKkirOF8tXXEbWSw34P3wT40Tn3g+u+cCH17xAWZymzscq8cojHB8340pR8QNVaD32w==}
     engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
 
-  '@stellar/stellar-sdk@17.4.0':
-    resolution: {integrity: sha512-IX6gi62yWQ+6Oz56LsVEEeSViSOWJL3BkttftwVmVsu+62nLTWNVsCmTWEzwgNLT/q5HGP25OnlU+hhy2E4wwA==}
+  '@stellar/stellar-sdk@17.5.0':
+    resolution: {integrity: sha512-jjxOLZOC/7EPK2ck8IRA5SpZzE4rqPeB7SwsPmzHwOw8rFDJY8v26ovMJTLcCXsbp9spvqqYkJrkGQSxTyhbWg==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -1938,6 +1938,10 @@ packages:
 
   form-data@4.0.6:
     resolution: {integrity: sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==}
+    engines: {node: '>= 6'}
+
+  form-data@4.0.7:
+    resolution: {integrity: sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g==}
     engines: {node: '>= 6'}
 
   fsevents@2.3.3:
@@ -3007,7 +3011,7 @@ snapshots:
   '@blue-stellar/core@0.2.0(@types/react@19.3.3)(bufferutil@4.2.0)(debug@4.4.3)(near-api-js@5.1.1)(react@19.3.1)(tslib@2.9.1)(typescript@5.9.3)(utf-8-validate@6.1.0)(zod@3.25.76)':
     dependencies:
       '@creit.tech/stellar-wallets-kit': 2.8.0(@types/react@19.3.3)(bufferutil@4.2.0)(debug@4.4.3)(near-api-js@5.1.1)(react@19.3.1)(tslib@2.9.1)(typescript@5.9.3)(utf-8-validate@6.1.0)(zod@3.25.76)
-      '@stellar/stellar-sdk': 17.4.0(debug@4.4.3)
+      '@stellar/stellar-sdk': 17.5.0(debug@4.4.3)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -3110,7 +3114,7 @@ snapshots:
       '@preact/signals': 2.9.0(preact@10.29.8)
       '@reown/appkit': 1.8.21(@types/react@19.3.3)(bufferutil@4.2.0)(debug@4.4.3)(react@19.3.1)(typescript@5.9.3)(utf-8-validate@6.1.0)(zod@3.25.76)
       '@stellar/freighter-api': 6.0.0
-      '@stellar/stellar-sdk': 17.4.0(debug@4.4.3)
+      '@stellar/stellar-sdk': 17.5.0(debug@4.4.3)
       '@trezor/connect-web': 10.0.0-beta.1(bufferutil@4.2.0)(tslib@2.9.1)(utf-8-validate@6.1.0)
       '@twind/core': 1.1.3(typescript@5.9.3)
       '@twind/preset-autoprefix': 1.0.7(@twind/core@1.1.3(typescript@5.9.3))(typescript@5.9.3)
@@ -3313,9 +3317,9 @@ snapshots:
   '@esbuild/win32-x64@0.27.7':
     optional: true
 
-  '@exodus/bytes@1.16.0(@noble/hashes@2.4.0)':
+  '@exodus/bytes@1.16.0(@noble/hashes@2.5.0)':
     optionalDependencies:
-      '@noble/hashes': 2.4.0
+      '@noble/hashes': 2.5.0
 
   '@hot-wallet/sdk@1.0.11(bufferutil@4.2.0)(near-api-js@5.1.1)(typescript@5.9.3)(utf-8-validate@6.1.0)':
     dependencies:
@@ -3533,7 +3537,7 @@ snapshots:
 
   '@noble/hashes@1.8.0': {}
 
-  '@noble/hashes@2.4.0': {}
+  '@noble/hashes@2.5.0': {}
 
   '@phosphor-icons/webcomponents@2.1.5':
     dependencies:
@@ -4601,11 +4605,11 @@ snapshots:
 
   '@stellar/js-xdr@5.0.0': {}
 
-  '@stellar/stellar-sdk@17.4.0(debug@4.4.3)':
+  '@stellar/stellar-sdk@17.5.0(debug@4.4.3)':
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@2.4.0)
+      '@exodus/bytes': 1.16.0(@noble/hashes@2.5.0)
       '@noble/ed25519': 3.2.0
-      '@noble/hashes': 2.4.0
+      '@noble/hashes': 2.5.0
       '@stellar/js-xdr': 5.0.0
       '@types/json-schema': 7.0.15
       axios: 1.20.0(debug@4.4.3)
@@ -5380,7 +5384,7 @@ snapshots:
   axios@1.20.0(debug@4.4.3):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3)
-      form-data: 4.0.6
+      form-data: 4.0.7
       https-proxy-agent: 5.0.1
       proxy-from-env: 2.1.0
     transitivePeerDependencies:
@@ -5542,10 +5546,10 @@ snapshots:
 
   csstype@3.2.4: {}
 
-  data-urls@8.0.0(@noble/hashes@2.4.0):
+  data-urls@8.0.0(@noble/hashes@2.5.0):
     dependencies:
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.0(@noble/hashes@2.4.0)
+      whatwg-url: 17.3.0(@noble/hashes@2.5.0)
     transitivePeerDependencies:
       - '@noble/hashes'
 
@@ -5739,6 +5743,15 @@ snapshots:
       es-set-tostringtag: 2.1.0
       hasown: 2.0.4
       mime-types: 2.1.35
+    optional: true
+
+  form-data@4.0.7:
+    dependencies:
+      asynckit: 0.4.0
+      combined-stream: 1.0.8
+      es-set-tostringtag: 2.1.0
+      hasown: 2.0.4
+      mime-types: 2.1.35
 
   fsevents@2.3.3:
     optional: true
@@ -5810,9 +5823,9 @@ snapshots:
 
   htm@3.1.1: {}
 
-  html-encoding-sniffer@7.0.0(@noble/hashes@2.4.0):
+  html-encoding-sniffer@7.0.0(@noble/hashes@2.5.0):
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@2.4.0)
+      '@exodus/bytes': 1.16.0(@noble/hashes@2.5.0)
     transitivePeerDependencies:
       - '@noble/hashes'
 
@@ -5918,14 +5931,14 @@ snapshots:
 
   js-tokens@4.0.0: {}
 
-  jsdom@31.0.1(@noble/hashes@2.4.0):
+  jsdom@31.0.1(@noble/hashes@2.5.0):
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@2.4.0)
+      '@exodus/bytes': 1.16.0(@noble/hashes@2.5.0)
       bcp-47: 2.1.2
       bcp-47-match: 2.0.3
-      data-urls: 8.0.0(@noble/hashes@2.4.0)
+      data-urls: 8.0.0(@noble/hashes@2.5.0)
       decimal.js: 10.6.0
-      html-encoding-sniffer: 7.0.0(@noble/hashes@2.4.0)
+      html-encoding-sniffer: 7.0.0(@noble/hashes@2.5.0)
       is-potential-custom-element-name: 1.0.1
       lru-cache: 11.5.3
       parse5: 8.1.1
@@ -5936,7 +5949,7 @@ snapshots:
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.0(@noble/hashes@2.4.0)
+      whatwg-url: 17.3.0(@noble/hashes@2.5.0)
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - '@noble/hashes'
@@ -6604,7 +6617,7 @@ snapshots:
       '@types/node': 22.20.7
       fsevents: 2.3.3
 
-  vitest@2.1.9(@types/node@22.20.7)(jsdom@31.0.1(@noble/hashes@2.4.0)):
+  vitest@2.1.9(@types/node@22.20.7)(jsdom@31.0.1(@noble/hashes@2.5.0)):
     dependencies:
       '@vitest/expect': 2.1.9
       '@vitest/mocker': 2.1.9(vite@5.4.21(@types/node@22.20.7))
@@ -6628,7 +6641,7 @@ snapshots:
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 22.20.7
-      jsdom: 31.0.1(@noble/hashes@2.4.0)
+      jsdom: 31.0.1(@noble/hashes@2.5.0)
     transitivePeerDependencies:
       - less
       - lightningcss
@@ -6650,9 +6663,9 @@ snapshots:
 
   whatwg-mimetype@5.0.0: {}
 
-  whatwg-url@17.3.0(@noble/hashes@2.4.0):
+  whatwg-url@17.3.0(@noble/hashes@2.5.0):
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@2.4.0)
+      '@exodus/bytes': 1.16.0(@noble/hashes@2.5.0)
       tr46: 7.0.0
       webidl-conversions: 8.0.1
     transitivePeerDependencies:
